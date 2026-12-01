@@ -62,9 +62,7 @@
         zip
         unvanquished
 	mpv
-	pvzge
 	pvz-portable
-	zeroad
 	tasks
 	vulnix
 	ntfs3g
