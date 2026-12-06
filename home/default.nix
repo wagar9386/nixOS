@@ -68,6 +68,7 @@
 	ntfs3g
 	sly
 	heroic
+	gamma-launcher
         (pkgs.writeShellScriptBin "deemix" ''
             nix run github:bambanah/deemix#webui &
             sleep 2
