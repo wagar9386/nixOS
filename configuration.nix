@@ -82,6 +82,7 @@
     unzip
     python3
     wine64
+    openssl
   ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];

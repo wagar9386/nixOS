@@ -69,6 +69,10 @@
 	sly
 	heroic
 	gamma-launcher
+	kdePackages.filelight
+	protontricks
+	vscode
+	ollama
         (pkgs.writeShellScriptBin "deemix" ''
             nix run github:bambanah/deemix#webui &
             sleep 2
